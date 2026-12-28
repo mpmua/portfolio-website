@@ -7,7 +7,7 @@ const projectsArray = [
   {
     img: "./img/msa-showcase.png",
     title: "My Salah App",
-    text: "A prayer habit tracker built with React, used by 2000+ active users and rated 4.9★ across app stores. It works fully offline thanks to local SQLite storage and includes a custom-built calendar view to help users spot streaks and stay on track. I focused on a clean interface and smooth animations to keep the experience simple and engaging.",
+    text: "A prayer habit tracker built with React, used by 10,000+ active users and rated 4.9★ across app stores. It works fully offline thanks to local SQLite storage and includes a custom-built calendar view to help users spot streaks and stay on track. I focused on a clean interface and smooth animations to keep the experience simple and engaging.",
     tech: [
       "ReactJS",
       "Typescript",
